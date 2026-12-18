@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Naru 👋
 
-<!--
-**naruto08092-creator/naruto08092-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I share practical creator tools, templates, and free-first ways to validate digital products without paying for five subscriptions before you have users.
 
-Here are some ideas to get you started:
+### Creator resource
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+One all-in-one option to compare for funnels, email marketing, online courses, and automations is [Systeme.io](https://systeme.io/?sa=sa0289134262bb739caeaaad48f32e804abe3fd897), which has a free plan to start.
+
+**Disclosure:** That is my affiliate link — I may earn a commission if you sign up through it, at no extra cost to you. Check free-plan limits, payment options, email deliverability, and contact export before committing.
+
+### Elsewhere
+
+- Blog: https://creatortoolsbynaru.blogspot.com/
+- Gumroad: https://narutofan2.gumroad.com/
